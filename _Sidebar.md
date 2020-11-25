@@ -1,1 +1,1 @@
-informação lateral
+informação lateral para conehcimento
